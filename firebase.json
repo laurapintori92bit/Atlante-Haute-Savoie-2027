@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "site": "atlante-haute-savoie-2027",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "LEGGIMI.txt",
+      "*.log"
+    ]
+  }
+}

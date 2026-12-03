@@ -1,0 +1,57 @@
+ATLANTE HAUTE-SAVOIE 2027 — ISTRUZIONI
+
+1. Estrai tutto lo ZIP in una cartella. Non aprire index.html direttamente
+   dall'archivio: l'app deve essere avviata attraverso un piccolo server locale.
+2. È necessario Python 3 e una connessione Internet. Se Python è già
+   installato, passa al punto 3. Per installarlo su Windows:
+
+   a. Vai su https://www.python.org/downloads/ e scarica il programma per
+      Windows proposto dal sito (Python Install Manager), oppure installa
+      Python Install Manager dal Microsoft Store.
+   b. Apri il file scaricato con doppio clic e scegli Installa. Segui le
+      istruzioni visualizzate. Se usi un programma di installazione classico
+      e vedi «Add Python to PATH», seleziona la casella prima di installare.
+   c. Apri un nuovo Prompt dei comandi: premi il tasto Windows, scrivi
+      cmd e premi Invio. Digita `python --version` e premi Invio. Se il
+      gestore propone di installare Python, segui le indicazioni e attendi
+      il completamento. Deve apparire una versione Python 3.
+   d. Se il comando non è riconosciuto, chiudi e riapri il terminale e
+      prova `py --version`. Se ancora non funziona, consulta la guida:
+      https://docs.python.org/3/using/windows.html
+
+3. Apri un terminale nella cartella estratta. Su Windows, apri la cartella
+   in Esplora file, clicca nella barra dell'indirizzo, scrivi cmd e premi
+   Invio. Poi digita:
+
+
+   Windows:       py -m http.server 8000 --bind 127.0.0.1
+   macOS / Linux: python3 -m http.server 8000 --bind 127.0.0.1
+
+   Su Windows, se il comando py non funziona, prova python al suo posto.
+4. Apri nel browser: http://localhost:8000
+5. Lascia aperto il terminale mentre usi l'app. Per fermare il server,
+   torna nel terminale e premi Ctrl+C. Se la porta 8000 è già occupata,
+   sostituisci 8000 nel comando e nell'indirizzo con 8001.
+
+COME USARLA
+Usa i filtri nella colonna Esplora per scegliere gare, bici, trail o trekking.
+Clicca un punto o una linea sulla mappa per informazioni e link. «Mostra sulla
+mappa» ingrandisce un percorso; i GPX disponibili si possono scaricare dalle
+schede. I filtri sulle vertigini nascondono i percorsi indicati. Tutti i
+percorsi con esposizione non verificata spariscono se attivi «Escludi anche
+da verificare». Per confrontare due luoghi usa «Calcola percorso auto».
+Stampa / salva PDF usa la finestra di stampa del browser.
+
+INTERNET E DATI
+Leaflet, le mappe OpenStreetMap e il calcolo stradale OSRM richiedono Internet.
+I quattro GPX inclusi sono salvati localmente; il servizio OSRM può essere
+indisponibile e non considera chiusure o accessi alle gare. Coordinate dei
+punti, date e percorsi sono in parte preliminari: consulta le fonti nelle
+schede. I punti spettatori sono zone indicative, non accessi autorizzati.
+La valutazione delle vertigini non garantisce la sicurezza: verifica condizioni,
+meteo, eventuali divieti e singoli passaggi con gli enti locali. Evita il
+Pas du Boret. Non è incluso un GPX ufficiale verificato delle gare.
+
+I GPX provengono dagli uffici turistici indicati nelle schede. Prima di
+pubblicare o ridistribuire ulteriormente il pacchetto, verifica le condizioni
+di riutilizzo presso i rispettivi titolari.
